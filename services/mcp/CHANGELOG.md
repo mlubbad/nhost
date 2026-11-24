@@ -1,3 +1,9 @@
+## [mcp@0.3.2] - 2026-11-24
+
+### Chore
+
+- *(deps)* Bump mcp-go and otel (#5449)
+
 ## [mcp@0.3.1] - 2026-11-11
 
 ### 🐛 Bug Fixes
